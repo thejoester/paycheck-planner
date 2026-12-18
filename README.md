@@ -19,7 +19,7 @@ Paycheck Planner shows what will be left from each paycheck after the bills on i
 
 ## Your data
 
-Your budget is stored on your phone. There is no account to create, and the app does not ask for bank logins. If Android backup is turned on, your phone may include the app's data in your Google account backup.
+Your budget is stored on your phone. There is no account to create, and the app does not ask for bank logins. If Android backup is turned on, your phone may include the app's data in your Google account backup. See the [privacy policy](PRIVACY.md).
 
 ## Requirements
 

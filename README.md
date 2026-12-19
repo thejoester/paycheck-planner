@@ -27,4 +27,4 @@ Android 8.0 or later. Pay schedules other than every two weeks are not supported
 
 ## Status
 
-In development. Not yet available on Google Play.
+Still in development and not yet available on Google Play. To request access to the testing version or send a general inquiry, [open an issue](https://github.com/thejoester/paycheck-planner/issues/new/choose). Issues are public, so please do not include your email address or budget details.
